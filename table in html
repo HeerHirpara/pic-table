@@ -1,0 +1,38 @@
+<html>
+    <body>
+        <table border="1" rules="group">
+            <tr>
+                <th colspan="5">Package equipments</th>
+            </tr>
+            <tr>
+                <th rowspan="2">Item name</th>
+                <th rowspan="2">Item Picture</th>
+                <th colspan="2">Item Description</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <th><b>Shoping heading</b></th>
+            </tr>
+            <tr>
+            <td rowspan="2">1</td>
+            <td rowspan="2"><img src="D:\1st_year_2025\WhatsApp Image 2025-09-06 at 20.40.58_4b445968.png" height="30" width="30"alt="my pic"/></td>
+            <td colspan="2">Ibm corecomputer</td>
+            <td>123</td>
+           </tr>
+           <tr>
+            <td colspan="2">shopping handling</td>
+            <td>20</td>
+           </tr>
+           <tr>
+            <td rowspan="2">2</td>
+            <td rowspan="2"><img src="D:\1st_year_2025\arv.jpg" height="30" width="30" alt="arv"/></td>
+             <td colspan="2">Ibm corecomputer</td>
+            <td>123</td>
+           </tr>
+            <tr>
+            <td colspan="2">shopping handling</td>
+            <td>20</td>
+           </tr>
+        </table>
+    </body>
+</html>
